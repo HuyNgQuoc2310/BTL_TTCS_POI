@@ -10,7 +10,7 @@ Chạy các lệnh từ thư mục gốc của repo bằng Python 3.10 trở lê
 python -m pip install -r requirements.txt
 ```
 
-Tải Yelp Open Dataset từ [trang dữ liệu Yelp](https://www.yelp.com/dataset). Tạo thư mục `data/raw/` nếu chưa có và đặt ba tệp sau vào đó, giữ nguyên tên:
+Tải Yelp Open Dataset từ [trang dữ liệu Yelp](https://www.kaggle.com/datasets/yelp-dataset/yelp-dataset/data). Tạo thư mục `data/raw/` nếu chưa có và đặt ba tệp sau vào đó, giữ nguyên tên:
 
 - `yelp_academic_dataset_business.json`
 - `yelp_academic_dataset_review.json`
