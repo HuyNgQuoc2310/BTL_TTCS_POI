@@ -1,0 +1,22 @@
+[
+  {
+    "user_id": "-MK7GGRiG9OQeUMqkYeVqw",
+    "name": "Lauren",
+    "history_count": 50,
+    "label": "Hoạt động nhiều thành phố",
+    "dominant_city_share": 0.58
+  },
+  {
+    "user_id": "-btcMnOND8URTv5Nwf-FjQ",
+    "name": "Dorcas",
+    "history_count": 50,
+    "label": "Tập trung một thành phố",
+    "dominant_city_share": 1.0
+  },
+  {
+    "user_id": "---r61b7EpVPkb4UVme5tA",
+    "name": "Brian",
+    "history_count": 5,
+    "label": "Ít lịch sử"
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "trials": [
+    {
+      "model": "UserBasedCF",
+      "params": {
+        "neighbors": 10
+      },
+      "validation_ndcg_at_10": 0.0008475794423008135
+    },
+    {
+      "model": "UserBasedCF",
+      "params": {
+        "neighbors": 30
+      },
+      "validation_ndcg_at_10": 0.0
+    },
+    {
+      "model": "MatrixFactorization",
+      "params": {
+        "factors": 10,
+        "regularization": 0.05
+      },
+      "validation_ndcg_at_10": 0.003429059704700679
+    },
+    {
+      "model": "MatrixFactorization",
+      "params": {
+        "factors": 20,
+        "regularization": 0.1
+      },
+      "validation_ndcg_at_10": 0.003338326971448808
+    },
+    {
+      "model": "GeoHybrid",
+      "params": {
+        "geo_weight": 0.25,
+        "bandwidth_km": 5.0
+      },
+      "validation_ndcg_at_10": 0.0034806494585919415
+    },
+    {
+      "model": "GeoHybrid",
+      "params": {
+        "geo_weight": 0.25,
+        "bandwidth_km": 20.0
+      },
+      "validation_ndcg_at_10": 0.0034303807670590207
+    },
+    {
+      "model": "GeoHybrid",
+      "params": {
+        "geo_weight": 0.5,
+        "bandwidth_km": 5.0
+      },
+      "validation_ndcg_at_10": 0.003668494501452278
+    },
+    {
+      "model": "GeoHybrid",
+      "params": {
+        "geo_weight": 0.5,
+        "bandwidth_km": 20.0
+      },
+      "validation_ndcg_at_10": 0.0032080609525549897
+    }
+  ],
+  "selected": {
+    "UserBasedCF": {
+      "neighbors": 10
+    },
+    "MatrixFactorization": {
+      "factors": 10,
+      "regularization": 0.05
+    },
+    "GeoHybrid": {
+      "geo_weight": 0.5,
+      "bandwidth_km": 5.0
+    }
+  }
+}

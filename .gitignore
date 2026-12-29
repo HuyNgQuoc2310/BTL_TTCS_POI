@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated data and experiment outputs
+yelp_academic_dataset_*.json
+/data/raw/
+/data/processed/
+results/*
+!results/.gitkeep
+!results/report/
+!results/full_data/
+!results/full_evaluation/
+!results/demo_cases.json
+!results/experiment_report.md
+!results/experiment_details.json
+!results/metrics.csv
+!results/metrics.json
+/results/full_evaluation/progress.json
+/file_thua/*
+!/file_thua/docs/
+!/file_thua/deliverables/

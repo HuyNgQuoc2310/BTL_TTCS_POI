@@ -1,0 +1,339 @@
+{
+  "setup": {
+    "total_reviews": 6990280,
+    "validation_start": "2019-01-06 03:47:03",
+    "test_start": "2020-03-10 04:53:28",
+    "validation_panel": {
+      "latest_users": 482448,
+      "positive_users": 309016,
+      "sampled_positive_users": 1500,
+      "sampling_seed": 20261105
+    },
+    "test_panel": {
+      "latest_users": 483478,
+      "positive_users": 296049,
+      "sampled_positive_users": 2000,
+      "sampling_seed": 20261106
+    },
+    "source_sha256": "a4edc050d14eec25373a75e7ee211d42f49f14f47230837d8c7849eb9c5f2f96",
+    "mf_params": {
+      "factors": 10,
+      "epochs": 15,
+      "learning_rate": 0.01,
+      "regularization": 0.05
+    },
+    "note": "All source reviews define the temporal split; train includes ALL reviews before cutoff. Evaluation uses a fixed uniform hash-sampled panel of positive-latest users, not every test user. No filtering by whether target can be recommended.",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "validation_train_rows": 4893196,
+    "selected_geo": {
+      "geo_weight": 0.5,
+      "bandwidth_km": 20.0
+    },
+    "validation_counts": {
+      "panel_users": 1500,
+      "eligible": 572,
+      "covered": 214,
+      "cold_user": 905,
+      "empty_GeoHybrid": 2,
+      "repeat_target": 23
+    },
+    "test_train_rows": 5941738,
+    "runtime": {
+      "python": "3.10.0",
+      "numpy": "2.2.6",
+      "numba": "0.68.1"
+    }
+  },
+  "runs": [
+    {
+      "seed": 42,
+      "metrics": {
+        "Popularity": {
+          "precision_at_5": 0.0017699115044247787,
+          "recall_at_5": 0.008849557522123894,
+          "ndcg_at_5": 0.005079371126176991,
+          "precision_at_10": 0.0013906447534766117,
+          "recall_at_10": 0.01390644753476612,
+          "ndcg_at_10": 0.0067668711689927484,
+          "precision_at_20": 0.001137800252844501,
+          "recall_at_20": 0.022756005056890013,
+          "ndcg_at_20": 0.009001099456197403
+        },
+        "UserBasedCF": {
+          "precision_at_5": 0.00025284450063211124,
+          "recall_at_5": 0.0012642225031605564,
+          "ndcg_at_5": 0.0006321112515802782,
+          "precision_at_10": 0.00037926675094816694,
+          "recall_at_10": 0.0037926675094816687,
+          "ndcg_at_10": 0.0014812541894990527,
+          "precision_at_20": 0.0004424778761061947,
+          "recall_at_20": 0.008849557522123894,
+          "ndcg_at_20": 0.002796738435080473
+        },
+        "MatrixFactorization": {
+          "precision_at_5": 0.00025284450063211124,
+          "recall_at_5": 0.0012642225031605564,
+          "ndcg_at_5": 0.0005444709963001176,
+          "precision_at_10": 0.00012642225031605562,
+          "recall_at_10": 0.0012642225031605564,
+          "ndcg_at_10": 0.0005444709963001176,
+          "precision_at_20": 0.00018963337547408347,
+          "recall_at_20": 0.0037926675094816687,
+          "ndcg_at_20": 0.0011656681368518921
+        },
+        "GeoHybrid": {
+          "precision_at_5": 0.00025284450063211124,
+          "recall_at_5": 0.0012642225031605564,
+          "ndcg_at_5": 0.0004890680243167404,
+          "precision_at_10": 0.00012642225031605562,
+          "recall_at_10": 0.0012642225031605564,
+          "ndcg_at_10": 0.0004890680243167404,
+          "precision_at_20": 0.00018963337547408347,
+          "recall_at_20": 0.0037926675094816687,
+          "ndcg_at_20": 0.0011185350320591836
+        }
+      },
+      "counts": {
+        "panel_users": 2000,
+        "cold_user": 1183,
+        "eligible": 791,
+        "covered": 277,
+        "empty_UserBasedCF": 28,
+        "repeat_target": 26,
+        "empty_Popularity": 1,
+        "empty_MatrixFactorization": 1,
+        "empty_GeoHybrid": 1
+      }
+    },
+    {
+      "seed": 43,
+      "metrics": {
+        "MatrixFactorization": {
+          "precision_at_5": 0.0005056890012642225,
+          "recall_at_5": 0.0025284450063211127,
+          "ndcg_at_5": 0.0013421065886786987,
+          "precision_at_10": 0.00037926675094816694,
+          "recall_at_10": 0.0037926675094816687,
+          "ndcg_at_10": 0.0017635140897322174,
+          "precision_at_20": 0.0003160556257901391,
+          "recall_at_20": 0.006321112515802781,
+          "ndcg_at_20": 0.0023592039503237353
+        },
+        "GeoHybrid": {
+          "precision_at_5": 0.00025284450063211124,
+          "recall_at_5": 0.0012642225031605564,
+          "ndcg_at_5": 0.0005444709963001176,
+          "precision_at_10": 0.00025284450063211124,
+          "recall_at_10": 0.0025284450063211127,
+          "ndcg_at_10": 0.0009250398909448473,
+          "precision_at_20": 0.00018963337547408347,
+          "recall_at_20": 0.0037926675094816687,
+          "ndcg_at_20": 0.0012486277857739442
+        }
+      },
+      "counts": {
+        "panel_users": 2000,
+        "cold_user": 1183,
+        "eligible": 791,
+        "covered": 277,
+        "repeat_target": 26,
+        "empty_MatrixFactorization": 1,
+        "empty_GeoHybrid": 1
+      }
+    },
+    {
+      "seed": 44,
+      "metrics": {
+        "MatrixFactorization": {
+          "precision_at_5": 0.0005056890012642225,
+          "recall_at_5": 0.0025284450063211127,
+          "ndcg_at_5": 0.001033539020616858,
+          "precision_at_10": 0.0005056890012642225,
+          "recall_at_10": 0.0050568900126422255,
+          "ndcg_at_10": 0.0017795501735648595,
+          "precision_at_20": 0.0003792667509481669,
+          "recall_at_20": 0.007585335018963337,
+          "ndcg_at_20": 0.0024048985201112895
+        },
+        "GeoHybrid": {
+          "precision_at_5": 0.00025284450063211124,
+          "recall_at_5": 0.0012642225031605564,
+          "ndcg_at_5": 0.0004890680243167404,
+          "precision_at_10": 0.00012642225031605562,
+          "recall_at_10": 0.0012642225031605564,
+          "ndcg_at_10": 0.0004890680243167404,
+          "precision_at_20": 0.00018963337547408347,
+          "recall_at_20": 0.0037926675094816687,
+          "ndcg_at_20": 0.0011102651648685151
+        }
+      },
+      "counts": {
+        "panel_users": 2000,
+        "cold_user": 1183,
+        "eligible": 791,
+        "covered": 277,
+        "repeat_target": 26,
+        "empty_MatrixFactorization": 1,
+        "empty_GeoHybrid": 1
+      }
+    }
+  ],
+  "summary": {
+    "Popularity": {
+      "precision_at_5": {
+        "mean": 0.0017699115044247787,
+        "std": 0.0
+      },
+      "recall_at_5": {
+        "mean": 0.008849557522123894,
+        "std": 0.0
+      },
+      "ndcg_at_5": {
+        "mean": 0.005079371126176991,
+        "std": 0.0
+      },
+      "precision_at_10": {
+        "mean": 0.0013906447534766117,
+        "std": 0.0
+      },
+      "recall_at_10": {
+        "mean": 0.01390644753476612,
+        "std": 0.0
+      },
+      "ndcg_at_10": {
+        "mean": 0.0067668711689927484,
+        "std": 0.0
+      },
+      "precision_at_20": {
+        "mean": 0.001137800252844501,
+        "std": 0.0
+      },
+      "recall_at_20": {
+        "mean": 0.022756005056890013,
+        "std": 0.0
+      },
+      "ndcg_at_20": {
+        "mean": 0.009001099456197403,
+        "std": 0.0
+      }
+    },
+    "UserBasedCF": {
+      "precision_at_5": {
+        "mean": 0.00025284450063211124,
+        "std": 0.0
+      },
+      "recall_at_5": {
+        "mean": 0.0012642225031605564,
+        "std": 0.0
+      },
+      "ndcg_at_5": {
+        "mean": 0.0006321112515802782,
+        "std": 0.0
+      },
+      "precision_at_10": {
+        "mean": 0.00037926675094816694,
+        "std": 0.0
+      },
+      "recall_at_10": {
+        "mean": 0.0037926675094816687,
+        "std": 0.0
+      },
+      "ndcg_at_10": {
+        "mean": 0.0014812541894990527,
+        "std": 0.0
+      },
+      "precision_at_20": {
+        "mean": 0.0004424778761061947,
+        "std": 0.0
+      },
+      "recall_at_20": {
+        "mean": 0.008849557522123894,
+        "std": 0.0
+      },
+      "ndcg_at_20": {
+        "mean": 0.002796738435080473,
+        "std": 0.0
+      }
+    },
+    "MatrixFactorization": {
+      "precision_at_5": {
+        "mean": 0.00042140750105351877,
+        "std": 0.00014597984050306593
+      },
+      "recall_at_5": {
+        "mean": 0.002107037505267594,
+        "std": 0.0007298992025153297
+      },
+      "ndcg_at_5": {
+        "mean": 0.0009733722018652247,
+        "std": 0.0004022072464741298
+      },
+      "precision_at_10": {
+        "mean": 0.00033712600084281506,
+        "std": 0.00019311317719999325
+      },
+      "recall_at_10": {
+        "mean": 0.00337126000842815,
+        "std": 0.0019311317719999327
+      },
+      "ndcg_at_10": {
+        "mean": 0.0013625117531990648,
+        "std": 0.0007084894487266721
+      },
+      "precision_at_20": {
+        "mean": 0.0002949852507374632,
+        "std": 9.655658859999661e-05
+      },
+      "recall_at_20": {
+        "mean": 0.0058997050147492625,
+        "std": 0.0019311317719999325
+      },
+      "ndcg_at_20": {
+        "mean": 0.0019765902024289723,
+        "std": 0.0007026506569817366
+      }
+    },
+    "GeoHybrid": {
+      "precision_at_5": {
+        "mean": 0.00025284450063211124,
+        "std": 0.0
+      },
+      "recall_at_5": {
+        "mean": 0.0012642225031605564,
+        "std": 0.0
+      },
+      "ndcg_at_5": {
+        "mean": 0.0005075356816445328,
+        "std": 3.198692078850813e-05
+      },
+      "precision_at_10": {
+        "mean": 0.0001685630004214075,
+        "std": 7.298992025153296e-05
+      },
+      "recall_at_10": {
+        "mean": 0.001685630004214075,
+        "std": 0.0007298992025153297
+      },
+      "ndcg_at_10": {
+        "mean": 0.0006343919798594428,
+        "std": 0.00025170847455684115
+      },
+      "precision_at_20": {
+        "mean": 0.00018963337547408347,
+        "std": 0.0
+      },
+      "recall_at_20": {
+        "mean": 0.0037926675094816687,
+        "std": 0.0
+      },
+      "ndcg_at_20": {
+        "mean": 0.0011591426609005476,
+        "std": 7.760662572257186e-05
+      }
+    }
+  }
+}

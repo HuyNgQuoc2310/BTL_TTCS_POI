@@ -1,0 +1,23 @@
+{
+  "sampling": "reservoir",
+  "sampling_seed": 42,
+  "max_reviews": 300000,
+  "sample_cache": "data\\processed\\reviews_reservoir_300000_seed42_5341868833_1791008864787794800.jsonl",
+  "sample_cache_hit": true,
+  "sampling_note": "uses a cached reservoir sample; its initial creation required a full scan of the review file",
+  "min_user_interactions": 2,
+  "min_business_interactions": 2,
+  "min_relevant_stars": 4.0,
+  "top_k": 5,
+  "sampled_interactions_after_filtering": 79698,
+  "train_interactions": 53911,
+  "test_interactions": 25787,
+  "positive_test_interactions": 18250,
+  "locally_covered_positive_test_interactions": 8913,
+  "local_catalog_coverage": 0.4883835616438356,
+  "user_city_filter": true,
+  "users_with_detected_location": 25787,
+  "users": 25787,
+  "businesses": 19381,
+  "recommendation_model": "MatrixFactorization"
+}

@@ -1,0 +1,16 @@
+{
+  "validation": {
+    "panel_users": 1500,
+    "eligible": 572,
+    "covered": 214,
+    "cold_user": 905,
+    "repeat_target": 23
+  },
+  "test": {
+    "panel_users": 2000,
+    "cold_user": 1183,
+    "eligible": 791,
+    "covered": 277,
+    "repeat_target": 26
+  }
+}

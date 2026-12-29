@@ -1,0 +1,67 @@
+{
+  "setup": {
+    "total_reviews": 6990280,
+    "validation_start": "2019-01-06 03:47:03",
+    "test_start": "2020-03-10 04:53:28",
+    "validation_panel": {
+      "latest_users": 482448,
+      "positive_users": 309016,
+      "sampled_positive_users": 1500,
+      "sampling_seed": 20261105
+    },
+    "test_panel": {
+      "latest_users": 483478,
+      "positive_users": 296049,
+      "sampled_positive_users": 2000,
+      "sampling_seed": 20261106
+    },
+    "source_sha256": "a4edc050d14eec25373a75e7ee211d42f49f14f47230837d8c7849eb9c5f2f96",
+    "mf_params": {
+      "factors": 10,
+      "epochs": 15,
+      "learning_rate": 0.01,
+      "regularization": 0.05
+    },
+    "note": "All source reviews define the temporal split; train includes ALL reviews before cutoff. Evaluation uses a fixed uniform hash-sampled panel of positive-latest users, not every test user. No filtering by whether target can be recommended.",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "validation_train_rows": 4893196,
+    "selected_geo": {
+      "geo_weight": 0.5,
+      "bandwidth_km": 20.0
+    },
+    "validation_counts": {
+      "panel_users": 1500,
+      "eligible": 572,
+      "covered": 214,
+      "cold_user": 905,
+      "empty_GeoHybrid": 2,
+      "repeat_target": 23
+    }
+  },
+  "trials": [
+    {
+      "geo_weight": 0.25,
+      "bandwidth_km": 5.0,
+      "ndcg_at_10": 0.0017482517482517483
+    },
+    {
+      "geo_weight": 0.25,
+      "bandwidth_km": 20.0,
+      "ndcg_at_10": 0.00227452796444752
+    },
+    {
+      "geo_weight": 0.5,
+      "bandwidth_km": 5.0,
+      "ndcg_at_10": 0.0017482517482517483
+    },
+    {
+      "geo_weight": 0.5,
+      "bandwidth_km": 20.0,
+      "ndcg_at_10": 0.0028512757929570936
+    }
+  ]
+}

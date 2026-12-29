@@ -1,0 +1,27 @@
+﻿{
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "files.exclude": {
+        "**/__pycache__": true,
+        "**/*.pyc": true,
+        ".venv": true,
+        "file_thua": true,
+        "data/raw": true,
+        "yelp_academic_dataset_*.json": true,
+        "data/processed/**/*.jsonl": true,
+        "data/processed/**/*.sqlite": true,
+        "data/processed/**/*.npz": true,
+        "data/processed/**/*.nbc": true,
+        "data/processed/**/*.nbi": true,
+        "results/report/**": true,
+        "results/experiment_report.md": true
+    },
+    "search.exclude": {
+        "**/__pycache__": true,
+        ".venv": true,
+        "file_thua": true,
+        "data/raw": true,
+        "yelp_academic_dataset_*.json": true,
+        "data/processed/**": true,
+        "results/report/**": true
+    }
+}

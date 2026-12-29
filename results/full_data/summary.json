@@ -1,0 +1,8 @@
+{
+  "review_rows": 6990280,
+  "selectable_users": 1987897,
+  "businesses": 150346,
+  "sampling": "none",
+  "checkpoint": "data/processed/full/mf_full.npz",
+  "metrics_scope": "Deployment model trained on every review; no independent test score."
+}
